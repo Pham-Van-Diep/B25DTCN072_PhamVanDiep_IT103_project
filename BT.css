@@ -1,0 +1,52 @@
+body {
+    font-family: cursive;
+    background-color: #fff7ed;
+}
+
+h1 {
+    background-color: #fde68a;
+    text-align: center;
+    color: black;
+}
+
+h2 {
+    color: #92400e;
+}
+
+#dh {
+    background-color: #fed7aa;
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    color: #78350f;
+}
+
+a:hover {
+    color: white;
+    background-color: #92400e;
+}
+
+#img {
+    text-align: center;
+}
+
+.tb {
+    background-color: white;
+}
+
+#kb {
+    text-align: center;
+    background-color: #78350f;
+}
+
+.hv:hover {
+    background-color: #78350f;
+    color: yellow;
+}
+
+ul {
+    color: #3f2a1d;
+    font-size: 16px;
+}
